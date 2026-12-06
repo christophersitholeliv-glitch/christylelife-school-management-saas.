@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#143d35">
+  <title>ChristyleLife School | Sign in</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell" id="app">
+    <section class="login-screen" id="loginScreen" aria-labelledby="loginTitle">
+      <div class="login-art" aria-hidden="true">
+        <div class="brand brand-light"><span class="brand-mark">C</span><span>ChristyleLife <small>School</small></span></div>
+        <div class="art-copy">
+          <span class="eyebrow">A better school day starts here</span>
+          <h1>Everything your school needs, in one place.</h1>
+          <p>Simple, thoughtful tools for Zimbabwe's school communities.</p>
+        </div>
+        <div class="art-footer">Made for the people who make education happen.</div>
+      </div>
+      <div class="login-panel">
+        <div class="brand brand-dark"><span class="brand-mark">C</span><span>ChristyleLife <small>School</small></span></div>
+        <div class="login-form-wrap">
+          <span class="eyebrow">WELCOME BACK</span>
+          <h2 id="loginTitle">Sign in to your school</h2>
+          <p class="muted">Use your school account to continue.</p>
+          <form id="loginForm">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="username" placeholder="you@school.co.zw" required>
+            <label for="password">Password</label>
+            <div class="password-wrap"><input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required minlength="4"><button type="button" class="password-toggle" id="togglePassword" aria-label="Show password">Show</button></div>
+            <div class="form-row"><label class="remember"><input type="checkbox" id="remember"> <span>Remember me</span></label><span class="small-note">Need help? Contact your school admin.</span></div>
+            <button class="button button-primary button-wide" type="submit">Sign in <span aria-hidden="true">→</span></button>
+            <p class="form-error" id="loginError" role="alert" hidden></p>
+          </form>
+          <div class="demo-note"><strong>Starter preview</strong><br>Enter any valid email and a password of 4 or more characters to view the sample dashboard.</div>
+        </div>
+        <footer class="login-legal">© 2026 ChristyleLife School <span>Zimbabwe</span></footer>
+      </div>
+    </section>
+
+    <section class="workspace" id="workspace" hidden>
+      <aside class="sidebar" id="sidebar">
+        <a class="brand brand-light sidebar-brand" href="#dashboard" aria-label="ChristyleLife School home"><span class="brand-mark">C</span><span>ChristyleLife <small>School</small></span></a>
+        <div class="school-switcher"><span class="school-avatar">CH</span><span><strong>Chiedza High School</strong><small>Harare, Zimbabwe</small></span><span class="switch-chevron">⌄</span></div>
+        <p class="nav-caption">SCHOOL</p>
+        <nav class="main-nav" aria-label="Main navigation">
+          <button class="nav-item active" data-view="dashboard"><span class="nav-icon">▦</span>Dashboard</button>
+          <button class="nav-item" data-view="students"><span class="nav-icon">♙</span>Students <span class="nav-count">248</span></button>
+        </nav>
+        <div class="sidebar-bottom"><div class="help-card"><span class="help-icon">?</span><strong>Need a hand?</strong><p>Your school admin can help with account access.</p></div><button class="profile-button" id="logoutButton"><span class="profile-avatar">TM</span><span class="profile-copy"><strong id="profileName">School Admin</strong><small id="profileEmail">admin@school.co.zw</small></span><span class="logout-icon" aria-hidden="true">↪</span></button></div>
+      </aside>
+
+      <div class="main-area">
+        <header class="topbar"><button class="mobile-menu" id="mobileMenu" aria-label="Toggle navigation">☰</button><div class="breadcrumb">Chiedza High School <span>/</span> <strong id="breadcrumbCurrent">Dashboard</strong></div><div class="topbar-right"><span class="date-chip"><span aria-hidden="true">◷</span> <span id="todayDate"></span></span><button class="icon-button" aria-label="Notifications">♧<i></i></button><span class="top-avatar">TM</span></div></header>
+        <main class="content">
+          <section class="view" id="dashboardView">
+            <div class="page-heading"><div><span class="eyebrow">MONDAY, 12 JANUARY 2026</span><h1>Good morning, <span id="greetingName">Admin</span> <span class="wave">☀</span></h1><p>Here’s what’s happening at your school today.</p></div><button class="button button-outline" id="dashboardStudents"><span>♙</span> View students</button></div>
+            <div class="welcome-banner"><div><span class="banner-label">YOUR SCHOOL AT A GLANCE</span><h2>A great day to make a difference.</h2><p>Keep your school community moving forward, one day at a time.</p></div><div class="banner-art" aria-hidden="true"><span class="sun"></span><span class="hill hill-one"></span><span class="hill hill-two"></span><span class="banner-book">✦</span></div></div>
+            <div class="section-heading"><div><h2>School overview</h2><p>A quick look at your school this term.</p></div><span class="term-label"><i></i> Term 1 · 2026</span></div>
+            <div class="stat-grid">
+              <article class="stat-card"><div class="stat-top"><span>Total students</span><span class="stat-icon green">♙</span></div><strong>248</strong><div class="stat-foot"><span class="trend">↗ 6.4%</span> <span>from last term</span></div></article>
+              <article class="stat-card"><div class="stat-top"><span>Teaching staff</span><span class="stat-icon purple">♧</span></div><strong>18</strong><div class="stat-foot"><span class="trend neutral">●</span> <span>Across all grades</span></div></article>
+              <article class="stat-card"><div class="stat-top"><span>Present today</span><span class="stat-icon blue">✓</span></div><strong>231</strong><div class="stat-foot"><span class="trend">93.1%</span> <span>student attendance</span></div></article>
+              <article class="stat-card"><div class="stat-top"><span>School location</span><span class="stat-icon amber">⌖</span></div><strong class="location-value">Harare</strong><div class="stat-foot"><span>Zimbabwe</span></div></article>
+            </div>
+            <div class="dashboard-lower"><section class="panel attendance-panel"><div class="panel-heading"><div><h2>Attendance snapshot</h2><p>Today's student attendance</p></div><span class="live-pill"><i></i> Today</span></div><div class="attendance-content"><div class="donut" aria-label="93 percent attendance"><div><strong>93%</strong><small>Present</small></div></div><div class="attendance-legend"><div><i class="legend-dot present"></i><span>Present</span><strong>231</strong></div><div><i class="legend-dot absent"></i><span>Absent</span><strong>17</strong></div><div class="attendance-total">Total enrolled <strong>248</strong></div></div></div></section>
+              <section class="panel term-panel"><div class="panel-heading"><div><h2>Term at a glance</h2><p>Keep the new term on track</p></div><span class="term-icon">▤</span></div><div class="term-details"><div><span>Current term</span><strong>Term 1, 2026</strong></div><div><span>School year</span><strong>2026</strong></div><div><span>School</span><strong>Chiedza High School</strong></div></div><div class="term-note"><span>✦</span> Wishing your school community a wonderful start to the year.</div></section></div>
+            <p class="prototype-note">Starter preview · Sample school information for demonstration only.</p>
+          </section>
+
+          <section class="view" id="studentsView" hidden>
+            <div class="page-heading students-heading"><div><span class="eyebrow">SCHOOL DIRECTORY</span><h1>Students</h1><p>View and find students enrolled at Chiedza High School.</p></div><span class="student-total"><strong>248</strong> students enrolled</span></div>
+            <section class="panel students-panel"><div class="students-toolbar"><div class="search-box"><span aria-hidden="true">⌕</span><input id="studentSearch" type="search" placeholder="Search by name, student ID or grade..." aria-label="Search students"></div><label class="filter-label" for="gradeFilter">Grade</label><select id="gradeFilter"><option value="all">All grades</option><option>Form 1</option><option>Form 2</option><option>Form 3</option><option>Form 4</option><option>Form 5</option><option>Form 6</option></select></div>
+              <div class="table-wrap"><table><thead><tr><th>STUDENT</th><th>STUDENT ID</th><th>GRADE</th><th>GENDER</th><th>STATUS</th><th></th></tr></thead><tbody id="studentRows"></tbody></table><div class="empty-state" id="emptyState" hidden><span>⌕</span><strong>No students found</strong><p>Try changing your search or grade filter.</p></div></div>
+              <div class="table-footer"><span id="resultCount">Showing 8 of 248 students</span><div class="pagination"><button disabled aria-label="Previous page">←</button><button class="page-current" aria-current="page">1</button><button aria-label="Next page" disabled>→</button></div></div>
+            </section><p class="prototype-note">Starter preview · Sample student records. No real student data is stored.</p>
+          </section>
+        </main>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
