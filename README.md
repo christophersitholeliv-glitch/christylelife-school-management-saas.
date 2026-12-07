@@ -30,4 +30,10 @@ Then visit <http://localhost:8000>. Sign in with any valid email and a password 
 
 ## Current scope and next step
 
-This phase intentionally includes only Login, Dashboard, and Students list. No backend, real account security, database, or real student records are connected. The uploaded ZIP is preserved in the repository; unpack it locally to inspect its original assets before deciding what to reuse.
+The existing Starter preview intentionally includes only Login, Dashboard, and Students list. Its sign-in is a front-end mock; it has no connected backend, real account security, database, or real student records. The uploaded ZIP is preserved in the repository; unpack it locally to inspect its original assets before deciding what to reuse.
+
+## SaaS foundation (Stage 1)
+
+This repository includes an independent Stage 1 SaaS foundation, separate from the Starter preview. It uses Flutter for the client, FastAPI for the API, and PostgreSQL as the planned central database for multiple independent schools. The initial Flutter target is web. No school workflows, authentication, database schema, or deployment are part of this foundation stage.
+
+See [DEVELOPMENT.md](DEVELOPMENT.md) for setup and run instructions, [DEVELOPMENT_PROGRESS.md](DEVELOPMENT_PROGRESS.md) for acceptance status, and [TESTING_STRATEGY.md](TESTING_STRATEGY.md) for checks. Toolchain requirements and workstation availability are recorded in [docs/development-environment.md](docs/development-environment.md).

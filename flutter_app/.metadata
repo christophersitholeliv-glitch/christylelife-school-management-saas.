@@ -1,0 +1,4 @@
+version:
+  revision: "737ba8f885"
+  channel: "stable"
+project_type: app
